@@ -1,0 +1,84 @@
+body {
+background: linear-gradient(135deg, #ff9ad5, #ff66cc, #cc33ff);
+color: #ffffff;
+font-family: monospace;
+display: flex;
+justify-content: center;
+align-items: center;
+height: 100vh;
+overflow: hidden;
+}
+
+/* KOTAK JAM */
+.kotak-jam {
+text-align: center;
+position: relative;
+z-index: 2;
+
+background: rgba(255, 182, 193, 0.2);
+backdrop-filter: blur(10px);
+
+padding: 20px 40px;
+border-radius: 15px;
+
+border: 2px solid #ff66cc;
+box-shadow: 0 0 15px #ff66cc;
+}
+
+/* tanggal */
+#tanggal {
+font-size: 20px;
+margin-bottom: 10px;
+color: #fff0f6;
+}
+
+/* JAM DIPERBESAR */
+#jam {
+font-size: 85px; /* 🔥 diperbesar */
+font-weight: bold;
+color: #ffffff;
+
+text-shadow:
+0 0 5px #ff1493,
+0 0 10px #ff66cc,
+0 0 20px #ff66cc,
+0 0 40px #ff99dd;
+}
+
+/* titik kedip */
+.kedip {
+animation: kedip 1s infinite;
+}
+
+@keyframes kedip {
+0% { opacity: 1; }
+50% { opacity: 0; }
+100% { opacity: 1; }
+}
+
+/* LOVE BACKGROUND */
+body::before {
+content: "💗 💖 💕 💘 💞 💓";
+position: absolute;
+top: 10%;
+left: 5%;
+font-size: 40px;
+opacity: 0.25;
+animation: gerak 10s linear infinite;
+}
+
+body::after {
+content: "💖 💕 💗 💘 💓 💞";
+position: absolute;
+bottom: 10%;
+right: 5%;
+font-size: 40px;
+opacity: 0.25;
+animation: gerak 12s linear infinite reverse;
+}
+
+@keyframes gerak {
+0% { transform: translateY(0); }
+50% { transform: translateY(-30px); }
+100% { transform: translateY(0); }
+}
